@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="refresh" content="2; url=https://web.telegram.org">
+<title>Telegram Web</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(135deg, #0e1621 0%, #1e2a38 100%);
+    color: #fff;
+    text-align: center;
+    padding: 24px;
+  }
+  .card { max-width: 420px; }
+  .logo {
+    font-size: 72px;
+    margin-bottom: 20px;
+    background: #229ED9;
+    border-radius: 22px;
+    width: 104px;
+    height: 104px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 30px rgba(34, 158, 217, .35);
+  }
+  h1 { font-size: 26px; font-weight: 600; margin-bottom: 14px; }
+  p { font-size: 15px; line-height: 1.55; color: #b9c6cf; margin-bottom: 26px; }
+  a.btn {
+    display: inline-block;
+    background: #229ED9;
+    color: #fff;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 14px 34px;
+    border-radius: 12px;
+    transition: transform .15s ease, box-shadow .15s ease;
+    box-shadow: 0 6px 18px rgba(34, 158, 217, .4);
+  }
+  a.btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(34, 158, 217, .5); }
+  .hint { margin-top: 22px; font-size: 13px; color: #7d8b96; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">✈</div>
+    <h1>Telegram Web</h1>
+    <p>Открываем Telegram Web… если страница не перешла автоматически, нажмите кнопку.</p>
+    <a class="btn" href="https://web.telegram.org" target="_blank" rel="noopener">Открыть Telegram Web</a>
+    <div class="hint">Автоматический переход через 2 секунды</div>
+  </div>
+  <script>
+    setTimeout(function () { window.location.replace("https://web.telegram.org"); }, 2000);
+  </script>
+</body>
+</html>
